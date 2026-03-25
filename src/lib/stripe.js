@@ -38,8 +38,8 @@ export async function createCheckout(priceId) {
 
   if (error) throw error
 
-  const stripe = await stripePromise
-  await stripe.redirectToCheckout({ sessionId: data.sessionId })
+  // Redirect directly to the Stripe URL
+  window.location.href = data.url
 }
 
 export async function openBillingPortal() {

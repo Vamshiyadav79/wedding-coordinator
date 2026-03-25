@@ -561,7 +561,7 @@ export default function WedPlan() {
         )}
       </div>
 
-      <div style={{ maxWidth: 1280, width: "100%", margin: "0 auto" }}>
+      <div style={{ maxWidth: 1000, margin: "0 auto", padding: "28px 24px 60px" }}>
         {pg === "dash" && <Dash vendors={vendors} timeline={timeline} go={setPg} />}
         {pg === "timeline" && <Timeline timeline={timeline} setTL={setTL} />}
         {pg === "vendors" && <Vendors vendors={vendors} setV={setV} />}
