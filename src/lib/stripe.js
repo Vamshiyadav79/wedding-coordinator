@@ -6,22 +6,32 @@ const stripePromise = loadStripe(import.meta.env.VITE_STRIPE_PUBLISHABLE_KEY)
 export const PLANS = [
   {
     name: 'Starter',
-    price: 7,
+    price: 9,
     priceId: import.meta.env.VITE_STRIPE_STARTER_PRICE_ID,
-    features: ['1 active event', '5 vendors', 'Timeline builder', 'Budget tracker'],
+    description: 'Perfect for getting started',
+    features: [
+      'Up to 3 active events',
+      'Unlimited vendors',
+      'Timeline builder',
+      'Budget tracker',
+      'Email support',
+    ],
   },
   {
     name: 'Professional',
-    price: 12,
+    price: 24,
     priceId: import.meta.env.VITE_STRIPE_PRO_PRICE_ID,
     popular: true,
-    features: ['5 active events', 'Unlimited vendors', 'Timeline builder', 'Budget tracker', 'Vendor messaging', 'Day-of dashboard'],
-  },
-  {
-    name: 'Business',
-    price: 19,
-    priceId: import.meta.env.VITE_STRIPE_BUSINESS_PRICE_ID,
-    features: ['Unlimited events', 'Unlimited vendors', 'All features', 'SMS reminders', 'Priority support', 'Team members'],
+    description: 'For professional event planners',
+    features: [
+      'Unlimited events',
+      'Unlimited vendors',
+      'Client portal magic links',
+      'Day-of dashboard',
+      'Real-time collaboration',
+      'Priority support',
+      'Advanced analytics',
+    ],
   },
 ]
 

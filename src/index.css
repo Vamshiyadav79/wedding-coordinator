@@ -1,14 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
 }
 
 body {
-  background: #FFFCF8;
-  min-height: 100vh;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-feature-settings: 'cv11', 'ss01';
+  font-variation-settings: 'opsz' 32;
 }
 
-#root {
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: #6366F1;
+  color: white;
+  font-weight: 500;
+  padding: 0.625rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.btn-primary:hover {
+  background-color: rgba(99, 102, 241, 0.9);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.card {
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.light .card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E5E5;
+}
+
+.dark .card {
+  background-color: #1E1E1E;
+  border: 1px solid #333333;
+}
+
+.input {
   width: 100%;
+  padding: 0.625rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.light .input {
+  background-color: #FAFAFA;
+  border-color: #E5E5E5;
+  color: #1A1A1A;
+}
+
+.dark .input {
+  background-color: #121212;
+  border-color: #333333;
+  color: #FFFFFF;
+}
+
+.input:focus {
+  ring: 2px;
+  ring-color: #6366F1;
+  border-color: transparent;
+}
+
+.text-balance {
+  text-wrap: balance;
 }
